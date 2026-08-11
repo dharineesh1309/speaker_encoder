@@ -1,0 +1,18 @@
+]633;E;for f in speaker_encoder/params_model.py speaker_encoder/model.py speaker_encoder/voice_encoder.py speaker_encoder/inference.py speaker_encoder/audio.py speaker_encoder/params_data.py speaker_encoder/hparams.py speaker_encoder/compute_embed.py speaker_encoder/train.py;6c69524a-3ba2-440e-be56-532547640206]633;C==================== speaker_encoder/params_model.py ====================
+
+==================== speaker_encoder/model.py ====================
+
+==================== speaker_encoder/voice_encoder.py ====================
+
+==================== speaker_encoder/inference.py ====================
+
+==================== speaker_encoder/audio.py ====================
+
+==================== speaker_encoder/params_data.py ====================
+
+==================== speaker_encoder/hparams.py ====================
+
+==================== speaker_encoder/compute_embed.py ====================
+
+==================== speaker_encoder/train.py ====================
+
